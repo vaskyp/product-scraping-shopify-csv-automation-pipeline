@@ -253,7 +253,7 @@ Used for updating inventory, pricing, and product status.
 #### Master Catalog Export
 
 ```text
-quest_products.csv
+supplier_products.csv
 ```
 
 Acts as the local catalog reference.
